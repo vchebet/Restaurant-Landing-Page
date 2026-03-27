@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RLP Restaurant | Exotic Cuisine</title>
+  <link rel="stylesheet" href="restaurant.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">RLP Food Lab</div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#reserve">Reserve</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn-primary">Book</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Exotic Tastes from Around the World</h1>
+      <p>Discover a curated menu of rare spices, ancestral recipes, and aromatic feasts from 7 continents.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">See Menu</a>
+        <a href="#reserve" class="btn-secondary">Reserve Table</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container content-grid">
+      <div>
+        <h2>RLP Restaurant</h2>
+        <p>At RLP, we bring exotic flavors to your table with modern presentation and true authenticity. Our chefs create daily tasting menus featuring ingredients like saffron, sumac, yuzu, and wild cardamom.</p>
+        <ul>
+          <li>Seasonal exotic menus</li>
+          <li>Chef tasting experiences</li>
+          <li>Cultural dining events</li>
+        </ul>
+      </div>
+      <div class="feature-cards">
+        <article>
+          <h3>Private Dining</h3>
+          <p>Experiential tables with live chef stories about each cuisine.</p>
+        </article>
+        <article>
+          <h3>Exotic Sips</h3>
+          <p>Rare tea ceremonies, mezcal flights, and handcrafted aperitifs.</p>
+        </article>
+        <article>
+          <h3>Local Artisans</h3>
+          <p>Partnering with global spice growers and local farms for quality.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="menu">
+    <div class="container">
+      <h2>Exotic Menu Highlights</h2>
+      <div class="menu-grid">
+        <article>
+          <h4>Moroccan Lamb Tagine<span>$34</span></h4>
+          <p>Preserved lemon, green olives, apricot couscous.</p>
+        </article>
+        <article>
+          <h4>Peruvian Ceviche Nikkei<span>$29</span></h4>
+          <p>Citrus sashimi, aji amarillo, cancha corn.</p>
+        </article>
+        <article>
+          <h4>Indian Jackfruit Biryani<span>$27</span></h4>
+          <p>Smoked rice, saffron, cashew yogurt raita.</p>
+        </article>
+        <article>
+          <h4>Thai Green Curry Lobster<span>$38</span></h4>
+          <p>Coconut broth, kaffir lime, krachai leaves.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experiences">
+    <div class="container">
+      <h2>Culinary Experiences</h2>
+      <div class="experience-grid">
+        <div>
+          <h3>7-Course World Tour</h3>
+          <p>Chef-curated tasting menu with paired bottles from global vineyards.</p>
+        </div>
+        <div>
+          <h3>Spice Lab</h3>
+          <p>Interactive table featuring spice origins, blending and tasting.</p>
+        </div>
+        <div>
+          <h3>Chef’s Table</h3>
+          <p>Intimate seating near the kitchen with personalized menu options.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="reserve">
+    <div class="container reserve-grid">
+      <div>
+        <h2>Reserve Your Adventure</h2>
+        <p>Secure your seat for an immersive meal and journey through exotic flavors.</p>
+        <ul>
+          <li>Group bookings up to 20</li>
+          <li>Custom menu requests available</li>
+          <li>Dietary accommodations welcomed</li>
+        </ul>
+      </div>
+      <form class="reserve-form" onsubmit="event.preventDefault(); alert('Thanks! Your booking request has been sent.');">
+        <label>Name<input type="text" required placeholder="Full name"></label>
+        <label>Email<input type="email" required placeholder="you@example.com"></label>
+        <label>Date<input type="date" required></label>
+        <label>Time<input type="time" required></label>
+        <label>Guests<input type="number" value="2" min="1" max="20" required></label>
+        <button type="submit" class="btn-primary">Reserve Now</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>RLP Restaurant</h3>
+        <p>88 Global Plaza, Foodhaven</p>
+        <p>Phone: (555) 987-6543</p>
+        <p>Email: hello@rlprestaurant.com</p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Mon-Thu 12pm–10pm</p>
+        <p>Fri-Sun 10am–11pm</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p>Instagram • Facebook • TikTok</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 RLP Restaurant — Exotic Cuisine Experiences</div>
+  </footer>
+</body>
+</html>
